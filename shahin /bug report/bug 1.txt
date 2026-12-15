@@ -1,0 +1,31 @@
+**Bug ID:** BUG-001
+
+**Bug Title:** Mobil versiyada hamburger menyusundakı bölmələrə klik etdikdə səhifənin açılmaması.
+
+**Environment:**
+- Device: iPhone
+- Browser: Safari
+- Platform: Mobile (iOS)
+- Website: QA Practice Shop
+
+**Preconditions:**
+İstifadəçi Practice Shop saytına daxil olmalıdır.
+
+**Steps to Reproduce:**
+1. Practice Shop saytını mobil telefonda aç.
+2. Sağ yuxarı küncdəki menyu düyməsinə klik et.
+3. Açılan menyudan "Kataloq" bölməsinə klik et.
+4. Səhifənin reaksiyasını yoxla.
+5. Eyni əməliyyatı digər menyu bölmələrində də təkrarla.
+
+**Expected Result:**
+İstifadəçi menyudan "Kataloq" və ya digər bölmələrə klik etdikdə müvafiq səhifə açılmalıdır.
+
+**Actual Result:**
+Menyu bölmələrinə klik etdikdə heç bir səhifə açılmır və istifadəçi eyni menyuda qalır. Yalnız "X" düyməsinə klik etdikdə menyu bağlanır və kataloq səhifəsi görünür.
+
+**Severity:** Major
+
+**Priority:** High
+
+**Bug Type:** Functional / Navigation Bug

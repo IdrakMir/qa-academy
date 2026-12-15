@@ -1,0 +1,33 @@
+# Test Case – Mobil menyuda Kataloq bölməsinin yoxlanılması
+
+**Test Case ID:** TC-001
+
+**Test Case Title:** Mobil versiyada hamburger menyusundan Kataloq bölməsinə keçidin yoxlanılması.
+
+**Module:** Navigation / Menu
+
+**Preconditions:**
+- İstifadəçi Practice Shop saytına daxil olmalıdır.
+- Sayt mobil telefonda açılmalıdır.
+- İnternet bağlantısı aktiv olmalıdır.
+
+**Test Steps:**
+
+1. Mobil telefonda Practice Shop saytını aç.
+2. Sağ yuxarı küncdə yerləşən hamburger menyu düyməsinə (3 xətt) klik et.
+3. Açılan menyudan "Kataloq" bölməsini seç.
+4. Səhifənin açılıb-açılmadığını yoxla.
+
+**Test Data:** Kataloq
+
+**Expected Result:**
+"Kataloq" bölməsinə klik etdikdə menyu bağlanmalı və istifadəçi kataloq səhifəsinə yönləndirilməlidir.
+
+**Actual Result:**
+Kataloq səhifəsi açılmır. İstifadəçi yalnız X düyməsinə klik etdikdən sonra kataloq səhifəsini görə bilir.
+
+**Status:** Failed
+
+**Test Type:** Functional Testing
+
+**Priority:** High
