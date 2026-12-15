@@ -1,0 +1,3 @@
+SELECT products.id, products.name, products.stock
+FROM products
+WHERE products.stock < 0;
